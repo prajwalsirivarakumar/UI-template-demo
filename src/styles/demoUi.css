@@ -1,0 +1,215 @@
+@import "@shared/styles/tokens.css";
+@import "@shared/styles/shell.css";
+
+/* Unified Demo UI additions strictly reusing V2 design tokens */
+
+.demo-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.demo-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-capsule);
+  background: var(--intent-success);
+  flex-shrink: 0;
+}
+
+.demo-dot.paused {
+  background: var(--intent-warning);
+}
+
+.demo-impact-hint {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--intent-warning);
+  background: var(--intent-warning-subtle);
+  color: var(--text-primary);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.demo-what-happened {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.demo-why-failed {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--intent-danger);
+  background: var(--intent-danger-subtle);
+  color: var(--intent-danger);
+  font-size: 12px;
+  line-height: 1.45;
+  margin-top: 10px;
+}
+
+.demo-step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.demo-step-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+}
+
+.demo-step-row.is-failed {
+  border-color: var(--intent-danger);
+  background: var(--intent-danger-subtle);
+}
+
+.demo-scope-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.demo-scope-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-base);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.demo-scope-chip.active {
+  border-color: var(--intent-primary);
+  background: var(--intent-primary-subtle);
+  color: var(--intent-primary);
+  font-weight: 600;
+}
+
+.demo-tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.demo-bar-track {
+  flex: 1;
+  height: 10px;
+  border-radius: var(--radius-xs);
+  background: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.demo-bar-fill {
+  height: 100%;
+  background: var(--intent-primary-solid);
+}
+
+.demo-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.demo-kpi-cell {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+}
+
+.demo-kpi-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.demo-kpi-value {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.demo-p2-group-header {
+  padding: 6px 12px;
+  background: var(--surface-muted);
+  border-bottom: 1px solid var(--border-default);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.demo-secret-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.demo-secret-row .form-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.demo-project-select {
+  height: 26px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  max-width: 175px;
+}
+
+@media (max-width: 1180px) {
+  .demo-status-pill,
+  .user-pill-info,
+  .demo-hide-compact {
+    display: none;
+  }
+}
+
+@media (pointer: coarse) {
+  .demo-scope-chip,
+  .demo-tag-chip {
+    min-height: 36px;
+  }
+}
